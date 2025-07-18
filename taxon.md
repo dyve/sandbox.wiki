@@ -1,0 +1,1 @@
+this is the organism that was the focus of the observation. it can be a [[species]], but it can also be an [[infraspecies]] or [[superspecies]].
